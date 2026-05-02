@@ -1,4 +1,4 @@
-const API_BASE = "http://localhost:8000";
+const API_BASE = "https://wsn-using-irada.onrender.com";
 
 export async function initSimulation(config) {
   const res = await fetch(`${API_BASE}/init`, {
