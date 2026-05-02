@@ -6,11 +6,11 @@ triggers autoencoder and Q-learning updates.
 import random
 from typing import Dict, List, Optional, Tuple
 
-from simulation.node import Node
-from ml.autoencoder import Autoencoder
-from ml.trust import TrustManager
-from rl.q_learning import QRouting
-from utils.metrics import MetricsCollector
+from backend.simulation.node import Node
+from backend.ml.autoencoder import Autoencoder
+from backend.ml.trust import TrustManager
+from backend.rl.q_learning import QRouting
+from backend.utils.metrics import MetricsCollector
 
 
 class Network:

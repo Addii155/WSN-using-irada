@@ -7,7 +7,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from typing import List, Optional, Dict
 
-from simulation.network import Network
+from backend.simulation.network import Network
 
 app = FastAPI(title="IRADA WSN Backend", version="1.0.0")
 

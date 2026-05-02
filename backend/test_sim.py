@@ -1,5 +1,5 @@
 """Quick test of the simulation backend."""
-from simulation.network import Network
+from backend.simulation.network import Network
 
 n = Network(num_nodes=20, attack_percent=10)
 m = n.step()
